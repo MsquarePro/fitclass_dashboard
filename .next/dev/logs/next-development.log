@@ -1,0 +1,8 @@
+{"timestamp":"00:00:01.959","source":"Server","level":"WARN","message":"⚠ The \"middleware\" file convention is deprecated. Please use \"proxy\" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy"}
+{"timestamp":"00:00:02.258","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:11.587","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:30.072","source":"Server","level":"WARN","message":"[activities:login_success] audit write failed: Could not find the 'subject_user_id' column of 'activities' in the schema cache"}
+{"timestamp":"00:00:32.889","source":"Browser","level":"DEBUG","message":"[useLeads] deferring fetch — waiting for branch {\"dashboardId\":\"meta-leads\",\"sheetName\":\"\"}"}
+{"timestamp":"00:00:32.889","source":"Browser","level":"DEBUG","message":"[useLeads] deferring fetch — waiting for branch {\"dashboardId\":\"meta-leads\",\"sheetName\":\"\"}"}
+{"timestamp":"00:00:35.881","source":"Server","level":"LOG","message":"○ Compiling /api/branches ..."}
+{"timestamp":"00:00:40.413","source":"Browser","level":"DEBUG","message":"[useLeads] dispatching fetch {\"dashboardId\":\"meta-leads\",\"sheetName\":\"Sec 83\",\"url\":\"/api/leads?dashboardId=meta-leads&sheet=Sec+83\"}"}
