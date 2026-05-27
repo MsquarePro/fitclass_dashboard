@@ -1,13 +1,3 @@
-module.exports = [
-"[turbopack-node]/transforms/postcss.ts { CONFIG => \"[project]/postcss.config.mjs [postcss] (ecmascript)\" } [postcss] (ecmascript, async loader)", ((__turbopack_context__) => {
-
-__turbopack_context__.v((parentImport) => {
-    return Promise.all([
-  "chunks/node_modules_13sb.px._.js",
-  "chunks/[root-of-the-server]__0d-m0h0._.js"
-].map((chunk) => __turbopack_context__.l(chunk))).then(() => {
-        return parentImport("[turbopack-node]/transforms/postcss.ts { CONFIG => \"[project]/postcss.config.mjs [postcss] (ecmascript)\" } [postcss] (ecmascript)");
-    });
-});
-}),
-];
+version https://git-lfs.github.com/spec/v1
+oid sha256:84f4ecef59bbfbe445a3b15717aa757130e850bb666fba124e7c6f1a69a0bce3
+size 597

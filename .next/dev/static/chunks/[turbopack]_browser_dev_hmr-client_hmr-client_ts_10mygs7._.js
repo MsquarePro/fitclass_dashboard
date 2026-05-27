@@ -1,5 +1,3 @@
-(globalThis["TURBOPACK_CHUNK_LISTS"] || (globalThis["TURBOPACK_CHUNK_LISTS"] = [])).push({
-    script: typeof document === "object" ? document.currentScript : undefined,
-    chunks: ["static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_0yjw1oe._.js"],
-    source: "dynamic"
-});
+version https://git-lfs.github.com/spec/v1
+oid sha256:182be87d1a0d10c841faa6983df09b983d193001fd200bc2f6cbe06f504480c4
+size 289

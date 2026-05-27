@@ -1,9 +1,3 @@
-{
-  "devFiles": [],
-  "ampDevFiles": [],
-  "polyfillFiles": [],
-  "lowPriorityFiles": [],
-  "rootMainFiles": [],
-  "pages": {},
-  "ampFirstPages": []
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6b8cf5d96b239eba5527f10bac175703cb7202f757b38c6c8a5ccb5293afbb2d
+size 151

@@ -1,7 +1,3 @@
-module.exports = [
-"[project]/.next-internal/server/app/api/users/assignable/route/actions.js [app-rsc] (server actions loader, ecmascript)", ((__turbopack_context__, module, exports) => {
-
-}),
-];
-
-//# sourceMappingURL=_next-internal_server_app_api_users_assignable_route_actions_1309uir.js.map
+version https://git-lfs.github.com/spec/v1
+oid sha256:8ea5f54614d6f3f971d3bf7158391bae257a36f85f71ebb3ddea8aa6213de65a
+size 294

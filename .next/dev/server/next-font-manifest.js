@@ -1,1 +1,3 @@
-self.__NEXT_FONT_MANIFEST="{\n  \"app\": {\n    \"[project]/app/dashboard/leads/page\": [\n      \"static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2\"\n    ],\n    \"[project]/app/login/page\": [\n      \"static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2\"\n    ],\n    \"[project]/app/page\": [\n      \"static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2\"\n    ]\n  },\n  \"appUsingSizeAdjust\": true,\n  \"pages\": {},\n  \"pagesUsingSizeAdjust\": false\n}"
+version https://git-lfs.github.com/spec/v1
+oid sha256:ea8a46fc5183baf48d4490c95920166b21dfbc685eb568e5a49a73e1f9951e12
+size 471

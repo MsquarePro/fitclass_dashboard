@@ -1,11 +1,3 @@
-{
-  "version": 4,
-  "routes": {},
-  "dynamicRoutes": {},
-  "notFoundRoutes": [],
-  "preview": {
-    "previewModeId": "01b191db2db8bc824cdb77a936e9119a",
-    "previewModeSigningKey": "0e33e022faeaa4c8b06e4025ea67b689d22e72eb0cfea476b9c8bd307c17e753",
-    "previewModeEncryptionKey": "92e3cf217ef1c2951c95aa207ac17d156cae8e756494e3dcb274aacb1411e87e"
-  }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:7bd53b946bbf416cb4309ef649c3d035b85ec8ba3e271540efe2777b5885559d
+size 354

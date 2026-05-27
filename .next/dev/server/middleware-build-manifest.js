@@ -1,26 +1,3 @@
-globalThis.__BUILD_MANIFEST = {
-  "pages": {
-    "/_app": []
-  },
-  "devFiles": [],
-  "polyfillFiles": [
-    "static/chunks/node_modules_next_dist_build_polyfills_polyfill-nomodule.js"
-  ],
-  "lowPriorityFiles": [
-    "static/development/_buildManifest.js",
-    "static/development/_ssgManifest.js",
-    "static/development/_clientMiddlewareManifest.js"
-  ],
-  "rootMainFiles": [
-    "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_10z625~._.js",
-    "static/chunks/node_modules_next_dist_compiled_next-devtools_index_0553esy.js",
-    "static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js",
-    "static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_0p3wegg._.js",
-    "static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js",
-    "static/chunks/node_modules_next_dist_client_0fhqo1d._.js",
-    "static/chunks/node_modules_next_dist_115brz8._.js",
-    "static/chunks/node_modules_@swc_helpers_cjs_0-4ujiy._.js",
-    "static/chunks/_0rqeker._.js",
-    "static/chunks/turbopack-_0p44nws._.js"
-  ]
-};
+version https://git-lfs.github.com/spec/v1
+oid sha256:8806fee38a5a6384d88521025fe22cc0b5512a37a448dea79ac13ff028b4c9e4
+size 1053

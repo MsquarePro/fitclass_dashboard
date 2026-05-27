@@ -1,20 +1,3 @@
-var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/login/page.js")
-R.c("server/chunks/ssr/node_modules_next_0xs5bdg._.js")
-R.c("server/chunks/ssr/node_modules_zod_v4_0vdp84q._.js")
-R.c("server/chunks/ssr/node_modules_@supabase_postgrest-js_dist_index_mjs_12ynyt0._.js")
-R.c("server/chunks/ssr/node_modules_@supabase_auth-js_dist_module_0ysap.1._.js")
-R.c("server/chunks/ssr/node_modules_ws_0ok6xp0._.js")
-R.c("server/chunks/ssr/node_modules_0ju0_ka._.js")
-R.c("server/chunks/ssr/[root-of-the-server]__11za-3.._.js")
-R.c("server/chunks/ssr/node_modules_next_dist_esm_0gybpgt._.js")
-R.c("server/chunks/ssr/node_modules_next_dist_compiled_07ho8ku._.js")
-R.c("server/chunks/ssr/node_modules_next_dist_server_route-modules_app-page_0f6k0sl._.js")
-R.c("server/chunks/ssr/[externals]__0n13xf4._.js")
-R.c("server/chunks/ssr/[root-of-the-server]__0ov203z._.js")
-R.c("server/chunks/ssr/node_modules_next_dist_client_components_0inhx6q._.js")
-R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_forbidden_0ghu-f7.js")
-R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_unauthorized_0cjv-23.js")
-R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_global-error_0lgvd_..js")
-R.c("server/chunks/ssr/_next-internal_server_app_login_page_actions_02kefem.js")
-R.m("[project]/node_modules/next/dist/esm/build/templates/app-page.js?page=/login/page { METADATA_0 => \"[project]/app/favicon.ico.mjs { IMAGE => \\\"[project]/app/favicon.ico (static in ecmascript, tag client)\\\" } [app-rsc] (structured image object, ecmascript)\", MODULE_1 => \"[project]/app/layout.tsx [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_2 => \"[project]/node_modules/next/dist/client/components/builtin/not-found.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_3 => \"[project]/node_modules/next/dist/client/components/builtin/forbidden.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_4 => \"[project]/node_modules/next/dist/client/components/builtin/unauthorized.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_5 => \"[project]/node_modules/next/dist/client/components/builtin/global-error.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_6 => \"[project]/app/login/page.tsx [app-rsc] (ecmascript, Next.js Server Component)\" } [app-rsc] (ecmascript)")
-module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-page.js?page=/login/page { METADATA_0 => \"[project]/app/favicon.ico.mjs { IMAGE => \\\"[project]/app/favicon.ico (static in ecmascript, tag client)\\\" } [app-rsc] (structured image object, ecmascript)\", MODULE_1 => \"[project]/app/layout.tsx [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_2 => \"[project]/node_modules/next/dist/client/components/builtin/not-found.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_3 => \"[project]/node_modules/next/dist/client/components/builtin/forbidden.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_4 => \"[project]/node_modules/next/dist/client/components/builtin/unauthorized.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_5 => \"[project]/node_modules/next/dist/client/components/builtin/global-error.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_6 => \"[project]/app/login/page.tsx [app-rsc] (ecmascript, Next.js Server Component)\" } [app-rsc] (ecmascript)").exports
+version https://git-lfs.github.com/spec/v1
+oid sha256:42d15fe90c86fdca95410dc30f9b65846f796bf794276ddd102ae1ff8ccdccb4
+size 3421

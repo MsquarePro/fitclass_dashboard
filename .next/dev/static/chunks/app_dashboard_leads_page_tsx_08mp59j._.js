@@ -1,5 +1,3 @@
-(globalThis["TURBOPACK_CHUNK_LISTS"] || (globalThis["TURBOPACK_CHUNK_LISTS"] = [])).push({
-    script: typeof document === "object" ? document.currentScript : undefined,
-    chunks: ["static/chunks/_0d-8.ev._.js","static/chunks/node_modules_ag-grid-community_dist_package_main_esm_mjs_0jrvq50._.js","static/chunks/node_modules_ag-grid-react_dist_package_index_esm_mjs_0p_qh.a._.js"],
-    source: "dynamic"
-});
+version https://git-lfs.github.com/spec/v1
+oid sha256:5905ff77f358be874be385edc3e7a242091583b3ca0cfb6e19c254c9602e6c2b
+size 410

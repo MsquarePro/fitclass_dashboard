@@ -1,10 +1,3 @@
-{
-  "pages": {},
-  "app": {
-    "[project]/app/dashboard/leads/page": [
-      "static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2"
-    ]
-  },
-  "appUsingSizeAdjust": true,
-  "pagesUsingSizeAdjust": false
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:95b2ca2e453722a0d4b74bfbf71ea11122969e72aacf202d0bf8e2f444d9f8e7
+size 208

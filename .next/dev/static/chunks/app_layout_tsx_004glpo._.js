@@ -1,5 +1,3 @@
-(globalThis["TURBOPACK_CHUNK_LISTS"] || (globalThis["TURBOPACK_CHUNK_LISTS"] = [])).push({
-    script: typeof document === "object" ? document.currentScript : undefined,
-    chunks: ["static/chunks/[root-of-the-server]__09fw-l_._.css","static/chunks/node_modules_next_dist_0tt2wve._.js"],
-    source: "dynamic"
-});
+version https://git-lfs.github.com/spec/v1
+oid sha256:3da55f10ab19d6832c5caecd444aca96595e030a4b3953f29f5cb6684f9bff60
+size 315

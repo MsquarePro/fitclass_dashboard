@@ -1,10 +1,3 @@
-{
-  "pages": {},
-  "app": {
-    "[project]/app/page": [
-      "static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2"
-    ]
-  },
-  "appUsingSizeAdjust": true,
-  "pagesUsingSizeAdjust": false
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f5e8fe27603a4de2425e9fe7dbfacb78a7febb2ac84caee9009a0de47d7ee0a6
+size 192

@@ -1,10 +1,3 @@
-module.exports = [
-"[project]/app/api/users/assignable/route.ts [app-route] (ecmascript, async loader)", ((__turbopack_context__) => {
-
-__turbopack_context__.v((parentImport) => {
-    return Promise.resolve().then(() => {
-        return parentImport("[project]/app/api/users/assignable/route.ts [app-route] (ecmascript)");
-    });
-});
-}),
-];
+version https://git-lfs.github.com/spec/v1
+oid sha256:c85977cb187323a9b349e1702ca0081c6f118ca4e0633bb7989a6099f5823cbf
+size 341
